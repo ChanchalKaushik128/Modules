@@ -1,0 +1,2 @@
+variable "MRG" {}
+variable "CRG" {}
